@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enter Birth Date</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+    <div class="card">
+        <h2>Enter Your Birth Date 🎈</h2>
+        <input type="date" id="dob">
+        <br><br>
+        <button onclick="goNext()">Submit</button>
+    </div>
+
+    <script>
+        function goNext() {
+            const dob = document.getElementById("dob").value;
+            if (dob === "") {
+                alert("Please enter your birth date");
+            } else {
+                window.location.href = "birthday.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
